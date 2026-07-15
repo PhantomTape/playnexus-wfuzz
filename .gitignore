@@ -1,0 +1,32 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs, caches and local configuration
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+!.env.example
+*.local
+.repopilot-backup/
+
+# Archives and generated output
+*.zip
+*.rar
+*.7z
+
+node_modules/
+dist/
+out/
+release/
+build/
+coverage/
